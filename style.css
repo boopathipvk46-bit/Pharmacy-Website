@@ -1,0 +1,762 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #e8f5e9;
+}
+
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 45px 40px;
+    background: #2e7d32;
+    color: white;
+    margin: auto;
+    height: 100px;
+    
+    
+}
+
+
+
+marquee{
+
+    color:green;
+    margin-top: 80px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size:xx-large;
+    
+}
+
+
+
+
+nav a {
+    margin-left: 100px;
+    text-decoration: none;
+    color: white;
+    font-weight: 800;
+    transition: 0.3s;
+    
+
+}
+
+nav a:hover {
+    color:black;
+}
+
+
+.hero {
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    color: #1b5e20;
+}
+
+.hero :hover{
+    color: black;
+}
+.hero p {
+    font-size: 1.2rem;
+    color: #33691e;
+    margin: 15px 0;
+}
+
+.btn {
+    text-decoration: none;
+    background: #2e7d32;
+    padding: 12px 25px;
+    color: white;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #1b5e20;
+}
+
+
+.page {
+    padding: 40px;
+    text-align: center;
+}
+
+.page h1 {
+    color: #1b5e20;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.page p {
+    font-size: 1.1rem;
+    margin: 10px 0;
+    color: #2e7d32;
+}
+
+.search-container {
+            width: 100%;
+            margin: 40px auto;
+            text-align: center;
+            
+        }
+
+        .search-container input {
+            width: 50%;
+            padding: 15px;
+            font-size: 18px;
+            border: 2px solid #0284c7;
+            border-radius: 8px;
+        }
+
+        .medicine-list {
+            width: 60%;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            overflow: auto;
+            
+
+        }
+
+        .medicine-item {
+            padding: 12px;
+            border-bottom: 1px solid #ccc;
+            font-size: 18px;
+        }
+
+        .medicine-item:last-child {
+            border-bottom: none;
+        }
+
+       
+
+
+
+.container {
+    width: 800px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px;
+    text-align: center;
+    margin: auto;
+    margin-top: 200px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #4caf50;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+ul {
+    list-style: none;
+    max-height: 250px;
+    overflow-y: scroll;
+    padding: 0;
+}
+
+ul li {
+    padding: 10px;
+    background: #c8e6c9;
+    margin: 6px 0;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+ul li:hover {
+    background: #81c784;
+    cursor: pointer;
+}
+
+.dolo{
+
+    margin-top: 50px;
+    margin: auto;
+    text-decoration: none;
+    
+
+}
+
+.dolo a{
+    
+    text-decoration: none;
+    font-size: larger;
+    color: crimson;
+    border: 2px solid black;
+    padding: 20px;
+    border-radius: 35px;
+    
+}
+.dolo  :hover{
+    background-color: #2e7d32;
+    color: white;
+}
+
+.dolo {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.dolo a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #0a5;
+}
+
+
+.medicine-section {
+    padding: 40px;
+    background:#c8e6c9;
+    
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.medicine-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 100px;
+
+}
+
+.medicine-card {
+    width: 220px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.medicine-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+}
+
+.medicine-card h3 {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.price {
+    font-weight: bold;
+    color: green;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.buy-btn {
+    background: #1e90ff;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.sell-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.buy-btn:hover {
+    background: #0b75d1;
+}
+
+.sell-btn:hover {
+    background: #1e7e34;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #1e90ff;
+    color: white;
+}
+
+.main-header nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.main-header nav a.active {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.about-section {
+    padding: 50px;
+    text-align: center;
+    background: #f4f6f8;
+}
+
+.about-section h1 {
+    margin-bottom: 15px;
+}
+
+.about-text {
+    max-width: 700px;
+    margin: auto;
+    font-size: 16px;
+}
+
+.mission-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+}
+
+.mission-card {
+    width: 300px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.why-section {
+    background: #f4f6f8;
+    padding: 40px;
+    text-align: center;
+}
+
+.why-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.why-card {
+    background: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    background:#1e7e34;
+    color: white;
+}
+
+.doctor-section {
+    padding: 40px;
+    text-align: center;
+    background: #ffffff;
+}
+
+.doctor-text {
+    max-width: 700px;
+    margin: 10px auto 30px;
+    font-size: 16px;
+}
+
+.doctor-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.doctor-card {
+    width: 250px;
+    background: #f4f6f8;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.doctor-card h3 {
+    margin-bottom: 10px;
+}
+
+.medicine-card,
+.doctor-card,
+.mission-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.medicine-card:hover,
+.doctor-card:hover,
+.mission-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+button {
+    border: none;
+    border-radius: 6px;
+    padding: 10px 18px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.buy-btn {
+    background: #1e90ff;
+    color: white;
+}
+
+.sell-btn {
+    background: #28a745;
+    color: white;
+}
+
+button:hover {
+    opacity: 1;
+}
+
+.contact-section {
+    padding: 50px 20px;
+    background: #f4f6f8;
+    text-align: center;
+}
+
+.contact-text {
+    max-width: 600px;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.contact-info,
+.contact-form {
+    background: #ffffff;
+    padding: 25px;
+    width: 320px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.contact-info h3 {
+    margin-top: 15px;
+}
+
+.contact-form form input,
+.contact-form form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 15px;
+    background: #1e90ff;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: #0b75d1;
+}
+
+
+
+
+
+
+
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e8f7f6;
+}
+
+
+.header {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background-color: #1e7f78;
+    color: white;
+}
+
+.search-box {
+    flex: 1;
+    background: white;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    padding: 8px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    margin-left: 5px;
+}
+
+.cart {
+    margin-left: 10px;
+    position: relative;
+    font-size: 22px;
+}
+
+.badge {
+    position: absolute;
+    top: -5px;
+    right: -8px;
+    background: red;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+}
+
+
+.most-searched {
+    padding: 15px;
+}
+
+.most-searched h3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-section {
+    text-align: center;
+    padding: 30px;
+    
+}
+
+.logo-section img {
+    width: 150px;
+    
+}
+
+.app-section {
+    text-align: center;
+    
+}
+
+.store-buttons img {
+    width: 150px;
+    margin: 10px;
+}
+
+
+.social {
+    text-align: center;
+    margin-top: 20px;
+
+}
+
+.icons span {
+    font-size: 28px;
+    margin: 20px;
+}
+
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: white;
+    display: flex;
+    border-top: 1px solid #ccc;
+}
+
+.nav-item {
+    flex: 1;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 12px;
+    color: #555;
+}
+
+.nav-item.active {
+    color: #1e7f78;
+    font-weight:bold;
+}
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width:1347px) {
+
+    header {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+        text-align: center;
+    }
+
+    nav a {
+        margin-left: 20px;
+        font-size: 14px;
+    }
+
+    #search {
+        width: 50% !important;
+        margin-top: 10px;
+    }
+
+    marquee {
+        font-size: large;
+        margin-top: 20px;
+    }
+
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    .container {
+        width: 90%;
+        margin-top: 20px;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    ul {
+        max-height: 200px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .dolo {
+        padding: 10px;
+    }
+
+    .dolo a {
+        font-size: 14px;
+        padding: 8px;
+        background-color: #f2f2f2;
+        border-radius: 6px;
+    }
+}
+@media screen and (min-width: 601px) and (max-width: 900px) {
+    .dolo a {
+        font-size: 16px;
+    }
+}
+@media screen and (min-width: 901px) {
+    .dolo a {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    header,
+    .main-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .medicine-container,
+    .mission-section,
+    .doctor-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .medicine-card,
+    .mission-card,
+    .doctor-card {
+        width: 90%;
+    }
+
+    .search-box {
+        width: 90%;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+   
+    
+
+
+  
+   
+
+    
